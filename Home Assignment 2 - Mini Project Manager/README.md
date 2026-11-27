@@ -1,4 +1,4 @@
-# Home Assignment 2 - Mini Project Manager
+# Mini Project Manager
 
 **Credits: 20**
 
