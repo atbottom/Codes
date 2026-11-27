@@ -1,4 +1,4 @@
-# Home Assignment 1 - Basic Task Manager
+# Basic Task Manager
 
 **Credits: 10**
 
